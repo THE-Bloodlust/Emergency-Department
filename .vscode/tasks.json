@@ -1,0 +1,28 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: g++.exe build active file",
+            "command": "g++",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "D:\\BS_CYBER3\\Data_Structure\\FINAL PROJECT\\src\\*.cpp",
+                "-o",
+                "D:\\BS_CYBER3\\Data_Structure\\FINAL PROJECT\\src\\main.exe"
+            ],
+            "options": {
+                "cwd": "D:\\BS_CYBER3\\Data_Structure\\FINAL PROJECT\\src"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Compiler: g++.exe"
+        }
+    ]
+}
